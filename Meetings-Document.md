@@ -12,7 +12,7 @@ Members Present:
 * Lucas Blanchard
 * Sean Mckenzie
 
-Topics covered:
+Topics Covered:
 * Set up in person meeting for next week (set for 27 at 3:30 in webster)
 * Questions for next tutorial
 * Extra features to be implemented
@@ -22,20 +22,20 @@ Topics covered:
 * Updated discord channel
 
 ## 24 January 2020
-Location: In person Scrum meeting
+Location: In person Scrum meeting in JM building
 
 Start Time: 12:35
 
 End Time: 13:15
 
-Members present
+Members Present:
 * Ian Guimaraes
 * Kizito Kabanza
 * Justin Loh
 * Lucas Blanchard
 * Sean Mckenzie
 
-Topics covered:
+Topics Covered:
 * Security
 * Project organization (per feature, multi-projects)
 * Assigning issues in github
@@ -44,3 +44,31 @@ Topics covered:
 * Priority decreasing order: Database, picture saving, account creation (validation), profile (page), bookmark, comment, 
 * Notifications
 * Need to create milestones for each sprint
+
+## 27 January 2020
+Location: In person within Webster Library
+
+Start Time: 15:30
+
+End Time: 16:00
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Justin Loh
+* Lucas Blanchard
+* Sean Mckenzie
+
+Topics Covered:
+* Sign up adds boxes, same page as login
+* User button will be dropdown; profile, log out, settings
+* Stream thumbnails will be be same size, but user will be able to crop out picture for thumbnail/ black bars to fill empty space
+* Implement limit on picture size
+* Profile page: move edit down next to bookmarks
+* See how android implements back button
+* Preserve stream scroll when viewing a picture
+* Refresh the stream (notify user when new posts are available [refresh stream trigger])
+* Notification counter
+* Header of each picture post has profile pic, username [links to profile] and follow button
+* Implement search feature [quality of life]
+* Password hint/ security question/ email
