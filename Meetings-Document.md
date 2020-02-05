@@ -72,3 +72,47 @@ Topics Covered:
 * Header of each picture post has profile pic, username [links to profile] and follow button
 * Implement search feature [quality of life]
 * Password hint/ security question/ email
+
+## 31 January 2020
+Location: In person Scrum meeting in JM building
+
+Start Time: 12:35
+
+End Time: 13:05
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Justin Loh
+
+Topics Covered:
+*Set up specific roles for everyone
+*Rework issues (too detailed)
+*Restructure tasks to focus around front end and back end development on singular issues
+*Everyone setup firebase account to have easier access to database for clarity
+*Change tags for user stories (also specifically reference specific issues)
+*IMPORTANT determine what version of android studios will be used
+
+## 3 February 2020
+Location: In person within Webster Library
+
+Start Time: 14:30
+
+End Time: 15:05
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Sean Mckenzie
+
+Topics Covered:
+* what version of android studios to use (6.0)
+* front end / back end distinction for different elements of app
+* sprint requirements
+* need of separate projects (as well as having a master project)
+* database integration
+* instead of using variables for account creation, use preferences
+* created multiple new projects
+* determined which projects were front end or back end
+* need to change tags for stories
+* need rename communication channels on discord to be more inline with project names
