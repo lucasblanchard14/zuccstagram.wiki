@@ -116,3 +116,35 @@ Topics Covered:
 * determined which projects were front end or back end
 * need to change tags for stories
 * need rename communication channels on discord to be more inline with project names
+
+## 7 February 2020
+Location: In person scrum meeting
+
+Start Time: 12:35
+
+End Time: 13:05
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Sean Mckenzie
+* Lucas Blanchard
+* Justin Loh
+
+Topics Covered:
+TODO
+
+## 13 February 2020
+Location: In person within Webster Library
+
+Start Time: 11:00
+
+End Time: 13:05
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Sean Mckenzie
+
+Topics Covered:
+* figuring out how to upload an android studios project to github
