@@ -132,7 +132,8 @@ Members Present:
 * Justin Loh
 
 Topics Covered:
-TODO
+* progress on tasks discussed
+* delegation of new responsibilities
 
 ## 13 February 2020
 Location: In person within Webster Library
@@ -147,4 +148,4 @@ Members Present:
 * Sean Mckenzie
 
 Topics Covered:
-* figuring out how to upload an android studios project to github
+* figuring out how to upload an android studios project to github (solved)
