@@ -149,3 +149,63 @@ Members Present:
 
 Topics Covered:
 * figuring out how to upload an android studios project to github (solved)
+
+## 14 February 2020
+Location: In person scrum meeting
+
+Start Time: 12:30
+
+End Time: 13:06
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Sean Mckenzie
+
+Topics Covered:
+* demoed what we had for sprint 2
+* discussed whats needed for sprint 3
+
+## 21 February 2020
+Location: In person scrum meeting
+
+Start Time: 12:30
+
+End Time: 13:06
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Sean Mckenzie
+* Justin Loh
+
+Topics Covered:
+* streamline app design (cut bookmark and timeline features)
+* discussion of app architecture (switching to fragmenting)
+* set goals for next week
+* what is needed for the block diagram
+* priority of tasks
+
+## 4 March 2020
+Location: In person within Webster Library
+
+Start Time: 14:30
+
+End Time: 15:35
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Sean Mckenzie
+* Justin Loh
+
+Topics Covered:
+* downloading from storage in database
+* sprint 4 requirements
+* acceptance testing
+* user search function
+* updating android studios
+* uploading profile pictures
+* updating permissions to firebase (online database)
+* block diagrams
+* pull requests still waiting to be approved
