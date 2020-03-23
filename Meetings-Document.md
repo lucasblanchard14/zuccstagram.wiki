@@ -209,3 +209,31 @@ Topics Covered:
 * updating permissions to firebase (online database)
 * block diagrams
 * pull requests still waiting to be approved
+
+## 22 March 2020
+Location: online through discord voice chat
+
+Start Time: 14:00
+
+End Time: 14:35
+
+Members Present:
+* Ian Guimaraes
+* Kizito Kabanza
+* Justin Loh
+* Lucas Blanchard
+* Sean Mckenzie
+
+
+Topics Covered:
+*    Image uploading not working properly on master branch
+*    Account validation
+*    Comments on posts not working properly crash during load
+*    Direct camera post needs to create an image uri
+*    Profile needs to be synced with the database to properly display the photos of the profile account
+*    Account validation required
+*    Notification almost done
+*    User list work in progress
+*    Edit profile work in progress
+*    Unit testing (needs 10 separate test cases )
+*    Code Refactoring
