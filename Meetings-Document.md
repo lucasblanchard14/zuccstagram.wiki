@@ -1,4 +1,31 @@
 # Meetings
+## 4 April 2020
+Location: online through discord voice chat
+
+Start Time: 15:30
+
+End Time: 16:00
+
+Members Present:
+* Ian Guimaraes
+* Justin Loh
+* Lucas Blanchard
+* Sean Mckenzie
+* Kizito Kabanza
+
+Topics Covered:
+* Determined day for next meeting (April 7)
+* Covered the current issues of each feature
+     * Follow: Test with multiple accounts
+     * Comment: Test with multiple accounts
+     * Post: Need to restructure DB and link images to profile
+     * Search Users: Convert from Fragment to Activity & confirm profile linking works
+     * Direct Post: Crashing, need to re-evaluate situation
+* Quality of code & Coding Style: Need to refactor code to ensure it is uniform and structured
+* Create test cases for all input groups & features, must complete login / signup validation
+* Need to complete acceptance testing for each feature
+* Create new issues for final sprint
+
 ## 23 January 2020
 Location: online through discord voice chat
 
