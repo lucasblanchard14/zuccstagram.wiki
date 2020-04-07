@@ -1,4 +1,31 @@
 # Meetings
+## 7 April 2020
+Location: online through discord voice chat
+
+Start Time: 16:00
+
+End Time: 17:00
+
+Members Present:
+* Ian Guimaraes
+* Justin Loh
+* Lucas Blanchard
+* Sean Mckenzie
+* Kizito Kabanza
+
+Topics Covered:
+* Final overview of current status of core and extra features
+* Determined what test cases were needed and how to implement them
+* Clean up project (Remove unused files)
+* Missing post description in detailed post
+* Remove unused button in detailed post
+* Update on report
+* Discussed content of final presentation
+* Removal of outdated stored properties on database that are causing errors in code
+* Discussed security needs of the app
+* Finalization of follow feature
+* Users need to know who they follow via user list
+
 ## 4 April 2020
 Location: online through discord voice chat
 
